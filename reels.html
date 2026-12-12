@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reels · Reelo</title>
+  <meta name="description" content="Reelo: short videos, comedy, podcasts and movies in one place.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="reels">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="home.html" aria-label="Reelo home"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="20" fill="#0b6e4f"/><path d="M15.5 12.5 29 20l-13.5 7.5z" fill="#f5a524" stroke="#f5a524" stroke-width="2.5" stroke-linejoin="round"/></svg><span>Reelo</span></a>
+    <form class="mobile-search" role="search"><svg class="icon icon-search" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><label class="visually-hidden" for="ms-q">Search titles</label><input class="input" id="ms-q" name="q" type="search" placeholder="Search titles" autocomplete="off"></form>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="home.html" aria-current="page">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="plans.html">Plans</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn search-toggle" type="button" aria-label="Search" aria-expanded="false"><svg class="icon icon-search" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      <a class="icon-btn avatar" href="profile.html" aria-label="Your profile"><svg class="icon icon-user" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
+    </div>
+    <button class="icon-btn nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+  <form class="header-search" role="search" hidden>
+    <div class="container">
+      <label class="visually-hidden" for="header-q">Search titles</label>
+      <input class="input" id="header-q" name="q" type="search" placeholder="Search titles" autocomplete="off">
+    </div>
+  </form>
+</header>
+<main class="shorts">
+  <section class="short-stage" id="short-stage" aria-label="Reel player. Click to pause or play.">
+    <img id="short-img" src="images/short-big-laugh.jpg" alt="">
+    <span class="pause-flag" aria-hidden="true"><svg class="icon icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l13-7.5a1 1 0 0 0 0-1.72l-13-7.5A1 1 0 0 0 7 4.5z"/></svg></span>
+    <div class="short-info">
+      <p class="user" id="short-user">@LagosLaughs</p>
+      <p class="title" id="short-title">Big Laugh clip</p>
+      <p class="meta" id="short-meta">Short video · 0:45</p>
+    </div>
+    <div class="short-bar" id="short-bar" aria-hidden="true"><span></span></div>
+  </section>
+
+  <aside class="side-actions" aria-label="Video actions">
+    <div class="act">
+      <button class="round-btn" id="short-like" type="button" aria-pressed="false" aria-label="Like"><svg class="icon icon-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button>
+      <span id="short-likes">12.5K</span>
+    </div>
+    <div class="act">
+      <button class="round-btn" id="short-comment" type="button" aria-label="Comments"><svg class="icon icon-comment" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></button>
+      <span id="short-comments">842</span>
+    </div>
+    <div class="act">
+      <button class="round-btn" id="short-share" type="button" aria-label="Share"><svg class="icon icon-send" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
+      <span id="short-shares">1.3K</span>
+    </div>
+    <div class="nav-pair">
+      <button class="round-btn small" id="short-prev" type="button" aria-label="Previous short"><svg class="icon icon-chevron-up" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m18 15-6-6-6 6"/></svg></button>
+      <button class="round-btn small" id="short-next" type="button" aria-label="Next short"><svg class="icon icon-chevron-down" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+    </div>
+  </aside>
+</main>
+<nav class="tabbar" aria-label="Mobile">
+  <a href="home.html" aria-current="page"><svg class="icon icon-home" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span>Home</span></a>
+  <a href="browse.html"><svg class="icon icon-compass" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/></svg><span>Browse</span></a>
+  <a href="plans.html"><svg class="icon icon-ticket" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z"/><path d="M13 5v2"/><path d="M13 11v2"/><path d="M13 17v2"/></svg><span>Plans</span></a>
+  <a href="profile.html"><svg class="icon icon-user" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Profile</span></a>
+</nav>
+<script src="js/icons.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/reels.js"></script>
+</body>
+</html>

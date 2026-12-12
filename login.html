@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in · Reelo</title>
+  <meta name="description" content="Reelo: short videos, comedy, podcasts and movies in one place.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="login">
+<header class="site-header site-header--auth">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Reelo home"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="20" fill="#0b6e4f"/><path d="M15.5 12.5 29 20l-13.5 7.5z" fill="#f5a524" stroke="#f5a524" stroke-width="2.5" stroke-linejoin="round"/></svg><span>Reelo</span></a>
+    <nav class="header-links" aria-label="Account">
+      <a class="btn btn-outline btn-sm" href="login.html">Log in</a>
+    </nav>
+  </div>
+</header>
+<main class="auth-main">
+  <section class="auth-card" aria-labelledby="login-h">
+    <h1 id="login-h">Welcome back</h1>
+    <p class="sub">Log in to pick up where you left off</p>
+    <form id="login-form" novalidate>
+      <p class="form-message" id="login-message" role="alert"></p>
+      <div class="field">
+        <label for="li-email">Email</label>
+        <input class="input" id="li-email" type="email" placeholder="you@example.com" autocomplete="email">
+        <p class="field-error" id="li-email-error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="li-password">Password</label>
+        <input class="input" id="li-password" type="password" placeholder="At least 8 characters" autocomplete="current-password">
+        <p class="field-error" id="li-password-error" role="alert"></p>
+      </div>
+      <a class="forgot" id="forgot-link" href="#">Forgot password?</a>
+      <button class="btn btn-primary btn-block" type="submit">Log in</button>
+    </form>
+    <p class="switch">New to Reelo? <a href="signup.html">Sign up</a></p>
+  </section>
+</main>
+<script src="js/icons.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plans · Reelo</title>
+  <meta name="description" content="Reelo: short videos, comedy, podcasts and movies in one place.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="plans">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="home.html" aria-label="Reelo home"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="20" fill="#0b6e4f"/><path d="M15.5 12.5 29 20l-13.5 7.5z" fill="#f5a524" stroke="#f5a524" stroke-width="2.5" stroke-linejoin="round"/></svg><span>Reelo</span></a>
+    <form class="mobile-search" role="search"><svg class="icon icon-search" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><label class="visually-hidden" for="ms-q">Search titles</label><input class="input" id="ms-q" name="q" type="search" placeholder="Search titles" autocomplete="off"></form>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="home.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="plans.html" aria-current="page">Plans</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn search-toggle" type="button" aria-label="Search" aria-expanded="false"><svg class="icon icon-search" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      <a class="icon-btn avatar" href="profile.html" aria-label="Your profile"><svg class="icon icon-user" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
+    </div>
+    <button class="icon-btn nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+  <form class="header-search" role="search" hidden>
+    <div class="container">
+      <label class="visually-hidden" for="header-q">Search titles</label>
+      <input class="input" id="header-q" name="q" type="search" placeholder="Search titles" autocomplete="off">
+    </div>
+  </form>
+</header>
+<main>
+  <section class="page-title container">
+    <h1>Choose your plan</h1>
+    <p>Start free. Upgrade when you want more.</p>
+  </section>
+  <section class="plans" aria-label="Plans">
+    <article class="plan">
+      
+      <h2>Free</h2>
+      <p class="price">&#8358;0</p>
+      <p class="per">Per month</p>
+      <ul><li><svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Limited titles</li><li><svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Ads between videos</li><li><svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Standard quality</li></ul>
+      <footer><button class="btn btn-outline btn-block" type="button" data-plan="Free">Continue with Free</button></footer>
+    </article>
+    <article class="plan">
+      
+      <h2>Basic</h2>
+      <p class="price">&#8358;2500</p>
+      <p class="per">Per month</p>
+      <ul><li><svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Full library</li><li><svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Fewer ads</li><li><svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> HD quality</li></ul>
+      <footer><button class="btn btn-outline btn-block" type="button" data-plan="Basic">Get started</button></footer>
+    </article>
+    <article class="plan plan--featured">
+      <span class="best">Best Value</span>
+      <h2>Premium</h2>
+      <p class="price">&#8358;7000</p>
+      <p class="per">Per month</p>
+      <ul><li><svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Full library</li><li><svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> No ads</li><li><svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> Downloads</li><li><svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> HD and 4K quality</li></ul>
+      <footer><button class="btn btn-primary btn-block" type="button" data-plan="Premium">Go premium</button></footer>
+    </article>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="index.html" aria-label="Reelo home"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="20" fill="#0b6e4f"/><path d="M15.5 12.5 29 20l-13.5 7.5z" fill="#f5a524" stroke="#f5a524" stroke-width="2.5" stroke-linejoin="round"/></svg><span>Reelo</span></a>
+        <p class="footer-tag">Stories, laughs and music, all in one place</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#">About</a>
+        <a href="#">Help</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+    <p class="footer-bottom">&copy; 2026 Reelo. All rights reserved</p>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Mobile">
+  <a href="home.html"><svg class="icon icon-home" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span>Home</span></a>
+  <a href="browse.html"><svg class="icon icon-compass" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/></svg><span>Browse</span></a>
+  <a href="plans.html" aria-current="page"><svg class="icon icon-ticket" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z"/><path d="M13 5v2"/><path d="M13 11v2"/><path d="M13 17v2"/></svg><span>Plans</span></a>
+  <a href="profile.html"><svg class="icon icon-user" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Profile</span></a>
+</nav>
+<script src="js/icons.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>
